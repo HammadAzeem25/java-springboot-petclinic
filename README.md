@@ -79,6 +79,35 @@ The following items should be installed in your system:
 
 4) Navigate to Petclinic
 
+## Sample utility scripts
+
+### Print objects from a JSON file
+
+The repository includes a simple Python helper (`scripts/json_printer.py`) that reads a JSON file and prints each contained object. This can be handy for quickly inspecting seed data or API responses saved to disk.
+
+```bash
+python scripts/json_printer.py scripts/sample_data.json
+```
+
+Sample output:
+
+```
+Object 1:
+{
+  "name": "Bella",
+  "species": "dog",
+  "age": 5
+}
+----------------------------------------
+Object 2:
+{
+  "name": "Whiskers",
+  "species": "cat",
+  "age": 3
+}
+----------------------------------------
+```
+
     Visit [http://localhost:8080](http://localhost:8080) in your browser.
 
 

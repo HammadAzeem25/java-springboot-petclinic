@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Bella",
+    "species": "dog",
+    "age": 5
+  },
+  {
+    "name": "Whiskers",
+    "species": "cat",
+    "age": 3
+  }
+]
